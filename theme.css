@@ -1,0 +1,49 @@
+:root{
+    --bg-primary-color:rgb(33, 30, 30);
+     --bg-secondary-color:#FD8A6B;
+     --bg-active-color:rgb(230, 230, 230);
+       --bg-danger-color:rgb(188, 40, 40);
+        --bg-success-color:rgb(50, 177, 28);
+
+   --text-primary-color:#F0F0DB;
+   --text-secondary-color:#30364F;
+   --text-tertiary-color:#11598b;
+   --text-active-color:#E1D9BC;
+
+
+
+
+  /* paddings */
+    --padding-sm:0.5rem;
+    --padding-md:1rem;
+     --padding-lg:1.5rem;
+     --padding-xl:2rem;
+     --padding-2xl:3rem;
+
+     /* gutters */
+
+    --gutter-sm:0.5rem;
+    --gutter-md:1rem;
+     --gutter-lg:1.5rem;
+     --gutter-xl:2rem;
+     --gutter-2xl:3rem;
+     
+
+/*  font-sizes */
+
+  --font-size-sm:0.875rem;
+    --font-size-md:1rem;
+     --font-size-lg:1.125rem;
+     --font-size-xl:1.25rem;
+     --font-size-2xl:1.125rem;
+
+
+     /* border-radius */
+       --border-radius-sm:0.2rem;
+    --border-radius-md:0.25rem;
+     --border-radius-lg:0.3rem;
+     --border-radius-xl:0.4rem;
+     --border-radius-2xl:0.5rem;
+
+
+}
